@@ -1,0 +1,86 @@
+/* ================= 1. 全站极简随机壁纸底图 ================= */
+html, body {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
+    url("https://minimalistic-wallpaper.demolab.com/?random") center / cover no-repeat,
+    linear-gradient(135deg, #e0e7ff 0%, #fce7f3 50%, #dbeafe 100%);
+}
+
+html.dark body::before {
+  background:
+    linear-gradient(rgba(10, 12, 18, 0.52), rgba(10, 12, 18, 0.52)),
+    url("https://minimalistic-wallpaper.demolab.com/?random") center / cover no-repeat,
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #090d16 100%);
+}
+
+/* 让最外层页面底板透明 */
+main,
+[class*="min-h-screen"],
+[class*="min-h-dvh"] {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* ================= 2. 侧边栏 & 顶部栏 毛玻璃效果 ================= */
+aside, header {
+  background-color: rgba(255, 255, 255, 0.62) !important;
+  backdrop-filter: blur(18px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(180%) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html.dark aside,
+html.dark header {
+  background-color: rgba(17, 24, 39, 0.62) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ================= 3. 所有功能卡片 半透明毛玻璃效果 ================= */
+.rounded-xl[class*="bg-white"],
+.rounded-2xl[class*="bg-white"],
+.rounded-lg[class*="bg-white"] {
+  background-color: rgba(255, 255, 255, 0.65) !important;
+  backdrop-filter: blur(16px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.08) !important;
+}
+
+html.dark .rounded-xl[class*="dark:bg-"],
+html.dark .rounded-2xl[class*="dark:bg-"],
+html.dark .rounded-lg[class*="dark:bg-"] {
+  background-color: rgba(22, 24, 34, 0.62) !important;
+  backdrop-filter: blur(16px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* ================= 4. 细滚动条 + 电影海报微放大动画 ================= */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.45);
+  border-radius: 9999px;
+}
+a img {
+  transition: transform 0.25s ease;
+}
+a:hover img {
+  transform: scale(1.03);
+}
