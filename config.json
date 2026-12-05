@@ -140,6 +140,44 @@
       "name": "🎬艾旦影视",
       "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
       "detail": "https://lovedan.net"
+    },
+    "youzhi": {
+      "name": "优质资源",
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "detail": ""
+    },
+    "mangguo": {
+      "name": "芒果资源",
+      "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
+      "detail": "https://caiji.mgzyapi.com"
+    },
+    "dazhong": {
+      "name": "大众资源",
+      "api": "https://cdn.dzzapi.com/api.php/provide/vod/",
+      "detail": "https://cdn.dzzapi.com"
+    },
+    "xigua": {
+      "name": "西瓜资源",
+      "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
+      "detail": "https://caiji.xgzyapi.com"
+    }
+  },
+  "lives": {
+    "哔哩哔哩直播": {
+      "name": "哔哩哔哩直播",
+      "url": "https://raw.githubusercontent.com/pan8664716/MultiLive/main/output/bilibili_live.m3u"
+    },
+    "抖音": {
+      "name": "抖音",
+      "url": "https://raw.githubusercontent.com/pan8664716/MultiLive/main/output/douyin_live.m3u"
+    },
+    "电视台 IPTV4": {
+      "name": "电视台 IPTV4",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
+    },
+    "中国电视台": {
+      "name": "中国电视台",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     }
   }
 }
